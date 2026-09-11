@@ -28,17 +28,7 @@ Location Services: geolocator
 
 Voice Alerts: flutter_tts
 
-👥 Team
-
-Soumya Gupta
-
-Tammana Agarwal
-
-Teena Sain
-
-Virendra Sharma
-
-Tushar Sharma
+Crafted by-
 
 Sujal gautam
 
